@@ -3744,6 +3744,18 @@
         "link": "https://management.azure.com/eed3b665-ab3a-47b6-8f48-c9382fb1dad6?api-version=2022-04-01"
     },
     {
+        "id": "9b4783a4-a2b0-49de-abac-91fa7ad9820c",
+        "name": "Foundry Local Contributor",
+        "description": "Manage Foundry Local control-plane resources.",
+        "link": "https://management.azure.com/9b4783a4-a2b0-49de-abac-91fa7ad9820c?api-version=2022-04-01"
+    },
+    {
+        "id": "0f78a79f-9839-41b4-9e57-1367c03d3fb7",
+        "name": "Foundry Local Reader",
+        "description": "Read Foundry Local control-plane resources.",
+        "link": "https://management.azure.com/0f78a79f-9839-41b4-9e57-1367c03d3fb7?api-version=2022-04-01"
+    },
+    {
         "id": "c883944f-8b7b-4483-af10-35834be79c4a",
         "name": "Foundry Owner",
         "description": "Grants full to manage Foundry project and accounts. Grants reader access to Foundry projects, reader access to Foundry accounts, and data actions for a Foundry project.",

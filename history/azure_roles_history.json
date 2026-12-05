@@ -5024,6 +5024,22 @@
         "deleted": "false"
     },
     {
+        "id": "9b4783a4-a2b0-49de-abac-91fa7ad9820c",
+        "name": "Foundry Local Contributor",
+        "description": "Manage Foundry Local control-plane resources.",
+        "link": "https://management.azure.com/9b4783a4-a2b0-49de-abac-91fa7ad9820c?api-version=2022-04-01",
+        "detected": "2026-12-05T08:52:04Z",
+        "deleted": "false"
+    },
+    {
+        "id": "0f78a79f-9839-41b4-9e57-1367c03d3fb7",
+        "name": "Foundry Local Reader",
+        "description": "Read Foundry Local control-plane resources.",
+        "link": "https://management.azure.com/0f78a79f-9839-41b4-9e57-1367c03d3fb7?api-version=2022-04-01",
+        "detected": "2026-12-05T08:52:04Z",
+        "deleted": "false"
+    },
+    {
         "id": "142bfaed-a13f-4c2d-bed2-6db62c4a1009",
         "name": "Foundry Project Runtime User",
         "description": "Allows interacting with Foundry agents at runtime with minimal required permissions.",

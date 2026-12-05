@@ -1458,12 +1458,6 @@
         "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/7e05723c-0bb0-42da-be95-ae9f08a6e53c"
     },
     {
-        "id": "3d67268e-b577-45f4-8feb-347a5ca24a37",
-        "name": "DynamicPermissions.Read.DetectionAndRemediation",
-        "description": "Read all dynamic permission detections and remediation history",
-        "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/3d67268e-b577-45f4-8feb-347a5ca24a37"
-    },
-    {
         "id": "7c9db06a-ec2d-4e7b-a592-5a1e30992566",
         "name": "EduAdministration.Read.All",
         "description": "Read Education app settings",
