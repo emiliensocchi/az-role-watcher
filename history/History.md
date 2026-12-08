@@ -6,7 +6,7 @@ Full record of **additions** and **removals** of roles and permissions in Micros
 
 | 🏷️ Category | ➕ Added | ❌ Removed |
 |----------|-------|---------|
-| ☁️ Azure roles | <span style="color:#009E73;font-weight:bold">171</span> | <span style="color:#D55E00;font-weight:bold">6</span> |
+| ☁️ Azure roles | <span style="color:#009E73;font-weight:bold">172</span> | <span style="color:#D55E00;font-weight:bold">6</span> |
 | 👤 Entra roles | <span style="color:#009E73;font-weight:bold">17</span> | 0 |
 | 🤖 MS Graph app permissions | <span style="color:#009E73;font-weight:bold">135</span> | <span style="color:#D55E00;font-weight:bold">2</span> |
 
