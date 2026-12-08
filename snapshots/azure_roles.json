@@ -2568,6 +2568,12 @@
         "link": "https://management.azure.com/dc12e0a0-00bc-4af0-adf0-b8c90236ba03?api-version=2022-04-01"
     },
     {
+        "id": "6236a244-6661-41a1-bd9b-411633affa66",
+        "name": "Container Apps Artifact Contributor",
+        "description": "Grants permission to create, update, and delete Container Apps Artifacts, but does not grant access to pull the contents of the Artifact.",
+        "link": "https://management.azure.com/6236a244-6661-41a1-bd9b-411633affa66?api-version=2022-04-01"
+    },
+    {
         "id": "2aea396c-91f9-444f-a367-6bd94ab9a5cf",
         "name": "Container Apps Artifact Data Pull",
         "description": "Grants content pull permission for Container Apps Artifacts, allowing callers to pull the contents of Artifact versions.",
