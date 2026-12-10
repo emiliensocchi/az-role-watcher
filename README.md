@@ -4,11 +4,11 @@ Get notified on the **addition** or **removal** of roles and permissions in Micr
 
 ### 🔔 Detected changes this year (2026) 
 
-> last updated: 2026-12-09T13:58:01Z 
+> last updated: 2026-12-10T16:10:07Z 
 
 | 🏷️ Category | ➕ Added | ❌ Removed |
 |----------|-------|---------|
-| ☁️ Azure roles | <span style="color:#009E73;font-weight:bold">172</span> | <span style="color:#D55E00;font-weight:bold">6</span> |
+| ☁️ Azure roles | <span style="color:#009E73;font-weight:bold">174</span> | <span style="color:#D55E00;font-weight:bold">6</span> |
 | 👤 Entra roles | <span style="color:#009E73;font-weight:bold">17</span> | 0 |
 | 🤖 MS Graph app permissions | <span style="color:#009E73;font-weight:bold">135</span> | <span style="color:#D55E00;font-weight:bold">2</span> |
 
