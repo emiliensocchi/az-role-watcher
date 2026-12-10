@@ -5460,6 +5460,18 @@
         "link": "https://management.azure.com/6c74a7c5-4a87-40f9-bb03-61e49aecbc78?api-version=2022-04-01"
     },
     {
+        "id": "24a4f4fe-2e18-4dbe-a77a-c0392e0cf51d",
+        "name": "Service Catalog Contributor Role",
+        "description": "Service Catalog Contributor Role to create, update, delete, and read Microsoft.Mission service catalogs and read catalog services. Does not grant access to Template Specs or other resources in the catalog managed resource group; use native Azure roles (for example, Template Spec Contributor).",
+        "link": "https://management.azure.com/24a4f4fe-2e18-4dbe-a77a-c0392e0cf51d?api-version=2022-04-01"
+    },
+    {
+        "id": "f50b7c3a-e374-4ba0-8a4b-5fb13a86bd35",
+        "name": "Service Catalog Reader Role",
+        "description": "Service Catalog Reader Role to read Microsoft.Mission service catalogs and catalog services. Does not grant access to Template Specs or other resources in the catalog managed resource group; use native Azure roles (for example, Template Spec Reader).",
+        "link": "https://management.azure.com/f50b7c3a-e374-4ba0-8a4b-5fb13a86bd35?api-version=2022-04-01"
+    },
+    {
         "id": "db7003cd-07a9-490c-bfa5-23e40314f8d7",
         "name": "Service Connector Contributor",
         "description": "Can Manage Service Connector.",
