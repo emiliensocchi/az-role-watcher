@@ -474,9 +474,45 @@
         "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/a88eef72-fed0-4bf7-a2a9-f19df33f8b83"
     },
     {
+        "id": "5f1239d7-9be2-4dcb-ac48-74f076c9dd93",
+        "name": "AutomationIntegrations.Read.All",
+        "description": "Read all security automation integrations",
+        "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/5f1239d7-9be2-4dcb-ac48-74f076c9dd93"
+    },
+    {
+        "id": "5ed0170d-8ae2-43f6-a16e-fbc0fd016d17",
+        "name": "AutomationIntegrations.ReadWrite.All",
+        "description": "Read and write all security automation integrations",
+        "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/5ed0170d-8ae2-43f6-a16e-fbc0fd016d17"
+    },
+    {
+        "id": "8012c0bf-6eef-49e9-b0a1-1b81d5c9e4af",
+        "name": "AutomationPlaybooks.Read.All",
+        "description": "Read all security playbooks",
+        "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/8012c0bf-6eef-49e9-b0a1-1b81d5c9e4af"
+    },
+    {
+        "id": "87d89551-9fa8-4d45-a8b3-14fbea15e92b",
+        "name": "AutomationPlaybooks.ReadExecutions.All",
+        "description": "Read all security playbook executions",
+        "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/87d89551-9fa8-4d45-a8b3-14fbea15e92b"
+    },
+    {
+        "id": "4aef8a20-4652-4d8d-8e04-7b24a298ad65",
+        "name": "AutomationPlaybooks.ReadWrite.All",
+        "description": "Read and write all security playbooks",
+        "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/4aef8a20-4652-4d8d-8e04-7b24a298ad65"
+    },
+    {
+        "id": "e5b6e2ad-52f5-4c7b-8adf-44cc872ef2e1",
+        "name": "AutomationPlaybooks.ReadWriteExecutions.All",
+        "description": "Create and read all security playbook executions",
+        "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/e5b6e2ad-52f5-4c7b-8adf-44cc872ef2e1"
+    },
+    {
         "id": "d80433ba-c09b-4b88-a6bf-1082396453c1",
         "name": "AutomationRules.Read.All",
-        "description": "Read all security automation rules and runs",
+        "description": "Read all security automation rules",
         "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/d80433ba-c09b-4b88-a6bf-1082396453c1"
     },
     {
@@ -1056,6 +1092,12 @@
         "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/ec42fb68-397f-40ab-baa1-c8d0b745a680"
     },
     {
+        "id": "1e10acef-60ab-47bf-bf88-7fd8d39f7faa",
+        "name": "CopilotCostManagement-UserData.Read.All",
+        "description": "Read Copilot cost data for all users and groups",
+        "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/1e10acef-60ab-47bf-bf88-7fd8d39f7faa"
+    },
+    {
         "id": "f033faa1-6d51-46ba-824a-ad86f514eed1",
         "name": "CopilotCostManagement.Read.All",
         "description": "Read all Copilot cost management data",
@@ -1456,6 +1498,12 @@
         "name": "Domain.ReadWrite.All",
         "description": "Read and write domains",
         "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/7e05723c-0bb0-42da-be95-ae9f08a6e53c"
+    },
+    {
+        "id": "3d67268e-b577-45f4-8feb-347a5ca24a37",
+        "name": "DynamicPermissions.Read.DetectionAndRemediation",
+        "description": "Read all dynamic permission detections and remediation history",
+        "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/3d67268e-b577-45f4-8feb-347a5ca24a37"
     },
     {
         "id": "7c9db06a-ec2d-4e7b-a592-5a1e30992566",
@@ -2164,6 +2212,18 @@
         "name": "LifecyclePolicies-AgentId.ReadWrite.All",
         "description": "Read and write identity lifecycle policies for agent identities",
         "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/00d1c504-8dc7-461b-8a0b-dc15c8f1bd5a"
+    },
+    {
+        "id": "b5847c52-61b1-4d49-af78-317c35c0312b",
+        "name": "LifecyclePolicies-Guests.Read.All",
+        "description": "Read identity lifecycle policies for external guests",
+        "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/b5847c52-61b1-4d49-af78-317c35c0312b"
+    },
+    {
+        "id": "c1f593ee-95ab-4ff0-9112-476cc8105f6d",
+        "name": "LifecyclePolicies-Guests.ReadWrite.All",
+        "description": "Read and write identity lifecycle policies for external guests",
+        "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/c1f593ee-95ab-4ff0-9112-476cc8105f6d"
     },
     {
         "id": "2cb19e7d-9012-40bf-9a22-69fc776af8b0",
@@ -3166,6 +3226,12 @@
         "name": "ResourcePolicyEvaluation.Read.All",
         "description": "Evaluate resource policies",
         "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/6642843d-a7e1-4fb6-9d68-9f7e75455c2b"
+    },
+    {
+        "id": "80e08075-4d97-48e8-a02b-4364b3266255",
+        "name": "ResourcePolicyEvaluationEvent.Read.All",
+        "description": "Read all resource policy evaluation events",
+        "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/80e08075-4d97-48e8-a02b-4364b3266255"
     },
     {
         "id": "2ff643d8-43e4-4a9b-88c1-86cb4a4b4c2f",
@@ -4208,13 +4274,13 @@
     {
         "id": "dd98c7f5-2d42-42d3-a0e4-633161547251",
         "name": "ThreatHunting.Read.All",
-        "description": "Run hunting queries and read shared saved hunting queries",
+        "description": "Run hunting queries and read schemas, shared queries, and functions",
         "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/dd98c7f5-2d42-42d3-a0e4-633161547251"
     },
     {
         "id": "6e251752-0d87-4158-b87b-b60e768fa657",
         "name": "ThreatHunting.ReadWrite.All",
-        "description": "Run hunting queries and manage all hunting functions",
+        "description": "Run hunting queries and manage shared hunting functions",
         "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/6e251752-0d87-4158-b87b-b60e768fa657"
     },
     {
