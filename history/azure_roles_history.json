@@ -6936,6 +6936,14 @@
         "deleted": "false"
     },
     {
+        "id": "30b3bcf2-670a-4bdc-8669-7e0ae0c0dfda",
+        "name": "Quantum Workspace Owner",
+        "description": "Create, read, and modify Workspace and job data. Make Workspace Data Contributor role assignments.",
+        "link": "https://management.azure.com/30b3bcf2-670a-4bdc-8669-7e0ae0c0dfda?api-version=2022-04-01",
+        "detected": "2026-12-14T15:21:30Z",
+        "deleted": "false"
+    },
+    {
         "id": "0e5f05e5-9ab9-446b-b98d-1e2157c94125",
         "name": "Quota Request Operator",
         "description": "Read and create quota requests, get quota request status, and create support tickets.",
