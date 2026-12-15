@@ -4648,6 +4648,14 @@
         "deleted": "false"
     },
     {
+        "id": "2f17ac47-730e-4810-8197-62fe6f215cdf",
+        "name": "EAndM Data User",
+        "description": "Process health data in E&M service API",
+        "link": "https://management.azure.com/2f17ac47-730e-4810-8197-62fe6f215cdf?api-version=2022-04-01",
+        "detected": "2026-12-15T20:03:55Z",
+        "deleted": "false"
+    },
+    {
         "id": "bc578a8a-7f30-4777-bc46-55f9058a8388",
         "name": "EBM Calc Data User",
         "description": "Process health data in EBM Calc service API",
@@ -5429,6 +5437,22 @@
         "description": "Create, read, modify, and delete inference accounts; as well as running inference workloads against those accounts. This role should be assigned to users who need full management capabilities over inference accounts, including the ability to run workloads.",
         "link": "https://management.azure.com/76315a85-9e6b-4514-9780-868b1977b64e?api-version=2022-04-01",
         "detected": "2026-05-08T04:16:51Z",
+        "deleted": "false"
+    },
+    {
+        "id": "287c0c12-5d8d-46da-abcf-790489280b65",
+        "name": "InfinityDB Contributor",
+        "description": "Lets you manage InfinityDB accounts and their resources. This role is in preview and subject to change.",
+        "link": "https://management.azure.com/287c0c12-5d8d-46da-abcf-790489280b65?api-version=2022-04-01",
+        "detected": "2026-12-15T20:03:55Z",
+        "deleted": "false"
+    },
+    {
+        "id": "d42fe596-4efd-4a5a-b557-8e5f423013cb",
+        "name": "InfinityDB Reader",
+        "description": "Lets you view InfinityDB accounts and their resources. This role is in preview and subject to change.",
+        "link": "https://management.azure.com/d42fe596-4efd-4a5a-b557-8e5f423013cb?api-version=2022-04-01",
+        "detected": "2026-12-15T20:03:55Z",
         "deleted": "false"
     },
     {
@@ -7781,6 +7805,14 @@
         "description": "Allows for generation of a user delegation key which can be used to sign SAS tokens",
         "link": "https://management.azure.com/db58b8e5-c6ad-4a2a-8342-4190687cbf4a?api-version=2022-04-01",
         "detected": "2010-02-01T00:00:00Z",
+        "deleted": "false"
+    },
+    {
+        "id": "00a52efa-d2d5-4132-af96-c9dc04ee336d",
+        "name": "Storage Blob Metadata Reader",
+        "description": "Allows read access to Azure Storage blob metadata snapshots and journals in the $metadata container.",
+        "link": "https://management.azure.com/00a52efa-d2d5-4132-af96-c9dc04ee336d?api-version=2022-04-01",
+        "detected": "2026-12-15T20:03:55Z",
         "deleted": "false"
     },
     {
