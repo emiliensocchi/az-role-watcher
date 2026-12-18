@@ -472,6 +472,30 @@
         "deleted": "false"
     },
     {
+        "id": "080b5a9f-6dee-4e28-963e-5f258cc23d1d",
+        "name": "AppRegistration.Create",
+        "description": "Register new applications",
+        "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/080b5a9f-6dee-4e28-963e-5f258cc23d1d",
+        "detected": "2026-12-18T06:20:11Z",
+        "deleted": "false"
+    },
+    {
+        "id": "b8eb98ef-e333-4e3a-8fca-011c4648cea6",
+        "name": "AppRegistration.DeleteRestore.All",
+        "description": "Delete and restore applications",
+        "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/b8eb98ef-e333-4e3a-8fca-011c4648cea6",
+        "detected": "2026-12-18T06:20:11Z",
+        "deleted": "false"
+    },
+    {
+        "id": "0618d785-fdf6-4c3d-b6ab-6023546d8a44",
+        "name": "AppRegistration.EnableDisable.All",
+        "description": "Enable and disable applications",
+        "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/0618d785-fdf6-4c3d-b6ab-6023546d8a44",
+        "detected": "2026-12-18T06:20:11Z",
+        "deleted": "false"
+    },
+    {
         "id": "06b708a9-e830-4db3-a914-8e69da51d44f",
         "name": "AppRoleAssignment.ReadWrite.All",
         "description": "Manage app permission grants and app role assignments",
@@ -2013,6 +2037,46 @@
         "description": "Read and write domains",
         "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/7e05723c-0bb0-42da-be95-ae9f08a6e53c",
         "detected": "2010-02-01T00:00:00Z",
+        "deleted": "false"
+    },
+    {
+        "id": "009809bc-2167-41d8-8c9d-17c0823c363f",
+        "name": "DynamicPermissionAssignments.Read.All",
+        "description": "Read all Dynamic Access assignments in the tenant",
+        "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/009809bc-2167-41d8-8c9d-17c0823c363f",
+        "detected": "2026-12-18T06:20:11Z",
+        "deleted": "false"
+    },
+    {
+        "id": "f6553d0b-5d3e-4772-a288-45682f5c59d4",
+        "name": "DynamicPermissionRequests.Read.All",
+        "description": "Read all Dynamic Access requests in the tenant",
+        "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/f6553d0b-5d3e-4772-a288-45682f5c59d4",
+        "detected": "2026-12-18T06:20:11Z",
+        "deleted": "false"
+    },
+    {
+        "id": "174b773e-ed63-4e09-b048-b5699d78b84b",
+        "name": "DynamicPermissionSessions.Read.All",
+        "description": "Read all Dynamic Access sessions in the tenant",
+        "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/174b773e-ed63-4e09-b048-b5699d78b84b",
+        "detected": "2026-12-18T06:20:11Z",
+        "deleted": "false"
+    },
+    {
+        "id": "aaf8720f-b808-448b-bc0a-741b5034aa08",
+        "name": "DynamicPermissionSettings.Read.All",
+        "description": "Read tenant-wide Dynamic Permissions settings",
+        "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/aaf8720f-b808-448b-bc0a-741b5034aa08",
+        "detected": "2026-12-18T06:20:11Z",
+        "deleted": "false"
+    },
+    {
+        "id": "02ad201a-95a5-4296-86c7-2320d8356785",
+        "name": "DynamicPermissionSettings.ReadWrite.All",
+        "description": "Read and write tenant-wide Dynamic Permissions settings",
+        "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/02ad201a-95a5-4296-86c7-2320d8356785",
+        "detected": "2026-12-18T06:20:11Z",
         "deleted": "false"
     },
     {
@@ -4893,6 +4957,14 @@
         "description": "Read service messages",
         "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/1b620472-6534-4fe6-9df2-4680e8aa28ec",
         "detected": "2010-02-01T00:00:00Z",
+        "deleted": "false"
+    },
+    {
+        "id": "e842f9b2-a5da-4f6f-a654-ebecbec6a4cd",
+        "name": "ServicePrincipal.DeleteRestore.All",
+        "description": "Delete and restore service principals",
+        "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/e842f9b2-a5da-4f6f-a654-ebecbec6a4cd",
+        "detected": "2026-12-18T06:20:11Z",
         "deleted": "false"
     },
     {

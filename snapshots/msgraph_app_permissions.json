@@ -342,6 +342,24 @@
         "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/aa595073-8ce6-409a-8b9e-258e9faab0f3"
     },
     {
+        "id": "080b5a9f-6dee-4e28-963e-5f258cc23d1d",
+        "name": "AppRegistration.Create",
+        "description": "Register new applications",
+        "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/080b5a9f-6dee-4e28-963e-5f258cc23d1d"
+    },
+    {
+        "id": "b8eb98ef-e333-4e3a-8fca-011c4648cea6",
+        "name": "AppRegistration.DeleteRestore.All",
+        "description": "Delete and restore applications",
+        "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/b8eb98ef-e333-4e3a-8fca-011c4648cea6"
+    },
+    {
+        "id": "0618d785-fdf6-4c3d-b6ab-6023546d8a44",
+        "name": "AppRegistration.EnableDisable.All",
+        "description": "Enable and disable applications",
+        "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/0618d785-fdf6-4c3d-b6ab-6023546d8a44"
+    },
+    {
         "id": "06b708a9-e830-4db3-a914-8e69da51d44f",
         "name": "AppRoleAssignment.ReadWrite.All",
         "description": "Manage app permission grants and app role assignments",
@@ -1498,6 +1516,36 @@
         "name": "Domain.ReadWrite.All",
         "description": "Read and write domains",
         "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/7e05723c-0bb0-42da-be95-ae9f08a6e53c"
+    },
+    {
+        "id": "009809bc-2167-41d8-8c9d-17c0823c363f",
+        "name": "DynamicPermissionAssignments.Read.All",
+        "description": "Read all Dynamic Access assignments in the tenant",
+        "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/009809bc-2167-41d8-8c9d-17c0823c363f"
+    },
+    {
+        "id": "f6553d0b-5d3e-4772-a288-45682f5c59d4",
+        "name": "DynamicPermissionRequests.Read.All",
+        "description": "Read all Dynamic Access requests in the tenant",
+        "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/f6553d0b-5d3e-4772-a288-45682f5c59d4"
+    },
+    {
+        "id": "174b773e-ed63-4e09-b048-b5699d78b84b",
+        "name": "DynamicPermissionSessions.Read.All",
+        "description": "Read all Dynamic Access sessions in the tenant",
+        "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/174b773e-ed63-4e09-b048-b5699d78b84b"
+    },
+    {
+        "id": "aaf8720f-b808-448b-bc0a-741b5034aa08",
+        "name": "DynamicPermissionSettings.Read.All",
+        "description": "Read tenant-wide Dynamic Permissions settings",
+        "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/aaf8720f-b808-448b-bc0a-741b5034aa08"
+    },
+    {
+        "id": "02ad201a-95a5-4296-86c7-2320d8356785",
+        "name": "DynamicPermissionSettings.ReadWrite.All",
+        "description": "Read and write tenant-wide Dynamic Permissions settings",
+        "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/02ad201a-95a5-4296-86c7-2320d8356785"
     },
     {
         "id": "3d67268e-b577-45f4-8feb-347a5ca24a37",
@@ -3654,6 +3702,12 @@
         "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/1b620472-6534-4fe6-9df2-4680e8aa28ec"
     },
     {
+        "id": "e842f9b2-a5da-4f6f-a654-ebecbec6a4cd",
+        "name": "ServicePrincipal.DeleteRestore.All",
+        "description": "Delete and restore service principals",
+        "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/e842f9b2-a5da-4f6f-a654-ebecbec6a4cd"
+    },
+    {
         "id": "5256681e-b7f6-40c0-8447-2d9db68797a0",
         "name": "ServicePrincipalEndpoint.Read.All",
         "description": "Read service principal endpoints",
@@ -4280,7 +4334,7 @@
     {
         "id": "6e251752-0d87-4158-b87b-b60e768fa657",
         "name": "ThreatHunting.ReadWrite.All",
-        "description": "Run hunting queries and manage shared hunting functions",
+        "description": "Run hunting queries and manage shared saved queries and functions",
         "link": "https://graph.microsoft.com/v1.0/directoryRoleTemplates/6e251752-0d87-4158-b87b-b60e768fa657"
     },
     {
