@@ -4806,6 +4806,12 @@
         "link": "https://management.azure.com/61aed14c-6c9a-4ed5-aa44-49fc5e96a167?api-version=2022-04-01"
     },
     {
+        "id": "1d18a0dd-a07b-4dd8-97f7-53ae3de5b894",
+        "name": "ORO Usage Operations Precheck Operator",
+        "description": "Allows an approved service identity to invoke Usage Operations Precheck api.",
+        "link": "https://management.azure.com/1d18a0dd-a07b-4dd8-97f7-53ae3de5b894?api-version=2022-04-01"
+    },
+    {
         "id": "ca0835dd-bacc-42dd-8ed2-ed5e7230d15b",
         "name": "Object Anchors Account Owner",
         "description": "Provides user with ingestion capabilities for an object anchors account.",
@@ -5758,6 +5764,18 @@
         "name": "Storage DataShare Contributor",
         "description": "Allows creating and managing storage dataShares to share data from storage accounts in-place. This role is in preview and subject to change.",
         "link": "https://management.azure.com/35c49d44-ccc1-4b18-8267-cfb3bacdd396?api-version=2022-04-01"
+    },
+    {
+        "id": "6178c21c-f767-47db-955b-c05330d6e6aa",
+        "name": "Storage Discovery Insights Data Collector",
+        "description": "Authorize Storage Discovery to collect insights from the assigned scope when configuring a workspace root. Does not grant insight reading, workspace management, or access to Storage data.",
+        "link": "https://management.azure.com/6178c21c-f767-47db-955b-c05330d6e6aa?api-version=2022-04-01"
+    },
+    {
+        "id": "7c009428-7dd2-4018-998e-c8adbf9c0635",
+        "name": "Storage Discovery Insights Data Reader",
+        "description": "Read insights from a Storage Discovery workspace. Does not grant workspace management, collection configuration, or access to Storage data.",
+        "link": "https://management.azure.com/7c009428-7dd2-4018-998e-c8adbf9c0635?api-version=2022-04-01"
     },
     {
         "id": "c8a487a2-c85b-4487-83a1-9f04cde10293",
