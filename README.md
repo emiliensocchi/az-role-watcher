@@ -2,15 +2,15 @@
 
 Get notified on the **addition** or **removal** of roles and permissions in Microsoft Entra ID and Azure.
 
-### 🔔 Detected changes this year (2026) 
+### 🔔 Detected changes this year (2027) 
 
-> last updated: 2026-12-31T08:49:04Z 
+> last updated: 2027-01-01T09:02:50Z 
 
 | 🏷️ Category | ➕ Added | ❌ Removed |
 |----------|-------|---------|
-| ☁️ Azure roles | <span style="color:#009E73;font-weight:bold">182</span> | <span style="color:#D55E00;font-weight:bold">6</span> |
-| 👤 Entra roles | <span style="color:#009E73;font-weight:bold">17</span> | 0 |
-| 🤖 MS Graph app permissions | <span style="color:#009E73;font-weight:bold">155</span> | <span style="color:#D55E00;font-weight:bold">1</span> |
+| ☁️ Azure roles | 0 | 0 |
+| 👤 Entra roles | 0 | 0 |
+| 🤖 MS Graph app permissions | 0 | 0 |
 
 
 ## 📃 Description 
