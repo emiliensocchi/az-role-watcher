@@ -4,7 +4,7 @@ Get notified on the **addition** or **removal** of roles and permissions in Micr
 
 ### 🔔 Detected changes this year (2027) 
 
-> last updated: 2027-01-01T09:02:50Z 
+> last updated: 2027-01-02T08:41:11Z 
 
 | 🏷️ Category | ➕ Added | ❌ Removed |
 |----------|-------|---------|
